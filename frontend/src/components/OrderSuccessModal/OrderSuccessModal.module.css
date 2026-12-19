@@ -1,0 +1,70 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(40, 40, 40, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.modal {
+  position: relative;
+  width: min(100%, 548px);
+  padding: 32px;
+  background: #28a12c;
+  color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.18);
+}
+
+.modal h2 {
+  font-size: 40px;
+  font-weight: 600;
+  line-height: 1.2;
+  margin: 0 40px 24px 0;
+}
+
+.modal p {
+  margin: 0 0 12px;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.closeButton {
+  position: absolute;
+  right: 24px;
+  top: 20px;
+  width: 36px;
+  height: 36px;
+  background: transparent;
+  border: none;
+  color: #ffffff;
+  font-size: 36px;
+  line-height: 1;
+}
+
+.closeButton:hover {
+  opacity: 0.7;
+}
+
+@media (max-width: 600px) {
+  .modal {
+    padding: 24px;
+  }
+
+  .modal h2 {
+    font-size: 30px;
+  }
+
+  .modal p {
+    font-size: 16px;
+  }
+
+  .closeButton {
+    right: 12px;
+    top: 12px;
+  }
+}

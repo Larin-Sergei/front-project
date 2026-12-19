@@ -1,0 +1,294 @@
+.page {
+  padding-top: 40px;
+  padding-bottom: 100px;
+  min-height: 450px;
+}
+
+.breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 40px;
+  color: #8b8b8b;
+  font-size: 14px;
+  flex-wrap: wrap;
+}
+
+.breadcrumbs a {
+  color: #8b8b8b;
+  text-decoration: none;
+}
+
+.breadcrumbs a:hover {
+  color: #28a12c;
+}
+
+.currentBreadcrumb {
+  color: #282828;
+  font-weight: 500;
+}
+
+.productLayout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 32px;
+  align-items: start;
+}
+
+.imageContainer {
+  width: 100%;
+  border: 1px solid #dddddd;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.productImage {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+}
+
+.details {
+  min-width: 0;
+}
+
+.title {
+  margin: 0 0 32px;
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.priceRow {
+  display: flex;
+  align-items: baseline;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 32px;
+}
+
+.currentPrice {
+  color: #282828;
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.oldPrice {
+  color: #8b8b8b;
+  font-size: 40px;
+  font-weight: 500;
+  text-decoration: line-through;
+}
+
+.discount {
+  align-self: flex-start;
+  padding: 6px 10px;
+  background: #28a12c;
+  color: #ffffff;
+  border-radius: 6px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.purchaseRow {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 12px;
+}
+
+.addButton {
+  flex: 1;
+  height: 58px;
+  padding: 0 24px;
+  border: 1px solid #28a12c;
+  border-radius: 6px;
+  background: #28a12c;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 600;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.addButton:hover {
+  background: #282828;
+  border-color: #282828;
+}
+
+.addButton:focus-visible {
+  outline: 2px solid #282828;
+  outline-offset: 3px;
+}
+
+.cartMessage {
+  margin: 0 0 24px;
+  color: #28a12c;
+  font-size: 14px;
+}
+
+.cartMessage a {
+  color: #282828;
+  font-weight: 600;
+}
+
+.descriptionSection {
+  margin-top: 36px;
+  padding-top: 24px;
+  border-top: 1px solid #dddddd;
+}
+
+.descriptionSection h2 {
+  margin: 0 0 16px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.description {
+  color: #282828;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.65;
+  white-space: pre-line;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 5;
+  line-clamp: 5;
+}
+
+.description.expanded {
+  display: block;
+}
+
+.readMore {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 0;
+  background: transparent;
+  border: none;
+  color: #282828;
+  text-decoration: underline;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.readMore:hover {
+  color: #28a12c;
+}
+
+.noDescription {
+  color: #8b8b8b;
+}
+
+.status {
+  font-size: 20px;
+  color: #8b8b8b;
+}
+
+.errorBox {
+  text-align: center;
+  padding: 64px 16px;
+}
+
+.errorBox h1 {
+  font-size: 40px;
+}
+
+.errorBox p {
+  color: #8b8b8b;
+  margin-bottom: 32px;
+}
+
+.backButton {
+  display: inline-block;
+  padding: 14px 28px;
+  background: #28a12c;
+  border-radius: 6px;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.backButton:hover {
+  background: #282828;
+}
+
+@media (max-width: 1024px) {
+  .title {
+    font-size: 32px;
+  }
+
+  .currentPrice {
+    font-size: 48px;
+  }
+
+  .oldPrice {
+    font-size: 30px;
+  }
+
+  .purchaseRow {
+    gap: 12px;
+  }
+
+  .addButton {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .page {
+    padding-top: 24px;
+    padding-bottom: 48px;
+  }
+
+  .breadcrumbs {
+    margin-bottom: 24px;
+    font-size: 12px;
+  }
+
+  .productLayout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .productImage {
+    max-height: 450px;
+  }
+
+  .title {
+    font-size: 28px;
+    margin-bottom: 24px;
+  }
+
+  .currentPrice {
+    font-size: 40px;
+  }
+
+  .oldPrice {
+    font-size: 26px;
+  }
+
+  .discount {
+    font-size: 16px;
+  }
+
+  .priceRow {
+    margin-bottom: 24px;
+  }
+
+  .descriptionSection {
+    margin-top: 24px;
+  }
+}
+
+@media (max-width: 400px) {
+  .purchaseRow {
+    flex-wrap: wrap;
+  }
+
+  .addButton {
+    flex-basis: 100%;
+  }
+}

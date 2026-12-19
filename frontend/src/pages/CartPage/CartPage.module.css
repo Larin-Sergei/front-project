@@ -1,0 +1,150 @@
+.page {
+  padding-top: 80px;
+  padding-bottom: 80px;
+  min-height: 400px;
+}
+
+.pageHeading {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.pageHeading h1 {
+  margin: 0;
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+.headingLine {
+  flex: 1;
+  height: 1px;
+  background: #dddddd;
+}
+
+.backToStore {
+  flex-shrink: 0;
+  padding: 8px 16px;
+  border: 1px solid #dddddd;
+  border-radius: 6px;
+  color: #8b8b8b;
+  font-size: 14px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.backToStore:hover {
+  color: #28a12c;
+  border-color: #28a12c;
+}
+
+.emptyCart {
+  padding: 0 0 40px;
+}
+
+.emptyCart p {
+  font-size: 20px;
+  line-height: 1.5;
+  margin: 0 0 32px;
+}
+
+.continueButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 300px;
+  min-height: 58px;
+  padding: 14px 24px;
+  background: #28a12c;
+  color: #ffffff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.continueButton:hover {
+  background: #282828;
+}
+
+.cartLayout {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1.55fr) minmax(340px, 1fr);
+  align-items: start;
+  gap: 32px;
+}
+
+.cartItems {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+
+@media (max-width: 1100px) {
+  .cartLayout {
+    grid-template-columns: 1fr;
+  }
+
+  .pageHeading h1 {
+    font-size: 48px;
+  }
+}
+
+@media (max-width: 768px) {
+  .page {
+    padding-top: 40px;
+    padding-bottom: 48px;
+  }
+
+  .pageHeading {
+    margin-bottom: 32px;
+    gap: 12px;
+  }
+
+  .pageHeading h1 {
+    font-size: 36px;
+  }
+
+  .emptyCart p {
+    font-size: 16px;
+  }
+
+  .continueButton {
+    min-width: 220px;
+    min-height: 48px;
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .pageHeading {
+    flex-wrap: wrap;
+  }
+
+  .pageHeading h1 {
+    font-size: 32px;
+  }
+
+  .headingLine {
+    display: none;
+  }
+
+  .backToStore {
+    margin-left: auto;
+    font-size: 12px;
+  }
+
+  .cartLayout {
+    gap: 24px;
+  }
+
+  .continueButton {
+    width: 100%;
+  }
+}

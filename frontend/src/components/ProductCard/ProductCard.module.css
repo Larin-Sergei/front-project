@@ -1,0 +1,152 @@
+.card {
+  border: 1px solid #dddddd;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #ffffff;
+  transition: box-shadow 0.2s ease;
+  min-width: 0;
+}
+
+.card:hover {
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+}
+
+.imageWrapper {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  border-bottom: 1px solid #dddddd;
+}
+
+.imageWrapper a {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.discount {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  padding: 4px 8px;
+  background: #28a12c;
+  color: white;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.addButton {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  width: calc(100% - 32px);
+  padding: 13px 8px;
+  border: 1px solid #28a12c;
+  border-radius: 6px;
+  background: #28a12c;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(6px);
+  transition: all 0.2s ease;
+}
+
+.addButton.visible,
+.addButton:focus-visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.addButton:hover {
+  background: #282828;
+  border-color: #282828;
+}
+
+.addButton.added {
+  background: #ffffff;
+  color: #282828;
+  border-color: #282828;
+}
+
+.info {
+  padding: 20px 24px 24px;
+}
+
+.title {
+  display: block;
+  color: #282828;
+  font-size: 16px;
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 16px;
+}
+
+.title:hover {
+  color: #28a12c;
+}
+
+.prices {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.currentPrice {
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.oldPrice {
+  font-size: 18px;
+  color: #8b8b8b;
+  text-decoration: line-through;
+}
+
+@media (hover: none) {
+  .addButton {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .info {
+    padding: 12px;
+  }
+
+  .currentPrice {
+    font-size: 24px;
+  }
+
+  .oldPrice {
+    font-size: 14px;
+  }
+
+  .discount {
+    top: 8px;
+    right: 8px;
+    font-size: 12px;
+  }
+
+  .addButton {
+    left: 8px;
+    bottom: 8px;
+    width: calc(100% - 16px);
+    padding: 10px 5px;
+    font-size: 13px;
+  }
+}

@@ -1,0 +1,277 @@
+.hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 600px;
+  overflow: hidden;
+  background-color: #4e7047;
+}
+
+.heroImage {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.heroOverlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.45) 0%,
+    rgba(0, 0, 0, 0.2) 55%,
+    rgba(0, 0, 0, 0.05) 100%
+  );
+  pointer-events: none;
+}
+
+.heroContainer {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+}
+
+.heroContent {
+  padding: 80px 0;
+}
+
+.heroContent h1 {
+  max-width: 1000px;
+  margin: 0 0 40px;
+  color: #ffffff;
+  font-size: clamp(40px, 5.6vw, 80px);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+}
+
+.heroButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 218px;
+  min-height: 58px;
+  padding: 14px 32px;
+  border: none;
+  border-radius: 6px;
+  background-color: #28a12c;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.heroButton:hover {
+  background-color: #282828;
+}
+
+.heroButton:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 4px;
+}
+
+.section {
+  margin-top: 80px;
+  margin-bottom: 80px;
+}
+
+.sectionHeading {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.sectionHeading h2 {
+  flex-shrink: 0;
+  margin: 0;
+  color: #282828;
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.headingLine {
+  flex: 1;
+  height: 1px;
+  background-color: #dddddd;
+}
+
+.viewAll {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  padding: 8px 16px;
+  border: 1px solid #dddddd;
+  border-radius: 6px;
+  color: #8b8b8b;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.2;
+  text-decoration: none;
+  white-space: nowrap;
+  transition:
+    color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.viewAll:hover {
+  color: #28a12c;
+  border-color: #28a12c;
+}
+
+.categoriesGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.productsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.error {
+  padding: 16px;
+  border-radius: 6px;
+  background-color: #fff1f1;
+  color: #c82828;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+@media (max-width: 1024px) {
+  .hero {
+    min-height: 480px;
+  }
+
+  .heroContent {
+    padding: 64px 0;
+  }
+
+  .heroContent h1 {
+    font-size: clamp(38px, 5vw, 60px);
+  }
+
+  .sectionHeading h2 {
+    font-size: 42px;
+  }
+
+  .categoriesGrid,
+  .productsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: 400px;
+  }
+
+  .heroImage {
+    object-position: 60% center;
+  }
+
+  .heroOverlay {
+    background: linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.6) 0%,
+      rgba(0, 0, 0, 0.25) 100%
+    );
+  }
+
+  .heroContent {
+    padding: 48px 0;
+  }
+
+  .heroContent h1 {
+    max-width: 650px;
+    margin-bottom: 32px;
+    font-size: 40px;
+    line-height: 1.15;
+  }
+
+  .heroButton {
+    min-width: 160px;
+    min-height: 48px;
+    padding: 12px 24px;
+    font-size: 16px;
+  }
+
+  .section {
+    margin-top: 48px;
+    margin-bottom: 48px;
+  }
+
+  .sectionHeading {
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+
+  .sectionHeading h2 {
+    font-size: 32px;
+  }
+
+  .viewAll {
+    min-height: 32px;
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+
+  .categoriesGrid,
+  .productsGrid {
+    gap: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    min-height: 350px;
+  }
+
+  .heroContent {
+    padding: 40px 0;
+  }
+
+  .heroContent h1 {
+    max-width: 100%;
+    margin-bottom: 24px;
+    font-size: clamp(30px, 8vw, 38px);
+  }
+
+  .heroButton {
+    min-width: 145px;
+    font-size: 14px;
+  }
+
+  .sectionHeading {
+    gap: 8px;
+  }
+
+  .sectionHeading h2 {
+    font-size: 26px;
+  }
+
+  .viewAll {
+    font-size: 11px;
+    padding: 6px 8px;
+  }
+
+  .categoriesGrid,
+  .productsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+}
